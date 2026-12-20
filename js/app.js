@@ -199,7 +199,7 @@ async function loadBest() {
       const input=$("input",bid),out=$("output",bid);
       input.oninput=()=>{
         const gain=offer(c,input.valueAsNumber).gain;
-        out.textContent=input.value&&input.validity.valid?inr(gain)+" "+(hi?"अंतर":"vs")+" "+market(c.baseline.market):"—";
+        out.textContent=input.value&&input.validity.valid?inr(c.baseline.net+gain)+" "+(hi?"हाथ में":"net")+" · "+inr(gain)+" "+(hi?"अंतर":"vs")+" "+market(c.baseline.market):"—";
         out.style.color=gain<0?"var(--negative)":"var(--positive)";
       };
       input.oninput();
