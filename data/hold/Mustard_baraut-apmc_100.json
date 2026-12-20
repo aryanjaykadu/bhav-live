@@ -1,0 +1,1 @@
+{"commodity":"Mustard","market":"Baraut APMC","history":[{"date":"2026-08-28","price":6800},{"date":"2026-09-29","price":6250},{"date":"2026-10-29","price":6600},{"date":"2026-10-31","price":7052}],"storage":"warehouse","storage_hi":"गोदाम","storage_per_day":0.5,"shrink_per_day":0.0001,"verdict":"abstain","reason":"stale","age_days":50,"options":[]}

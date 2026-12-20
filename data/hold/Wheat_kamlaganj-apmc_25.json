@@ -1,0 +1,1 @@
+{"commodity":"Wheat","market":"Kamlaganj APMC","history":[{"date":"2026-08-20","price":2600},{"date":"2026-09-12","price":2650},{"date":"2026-10-02","price":2600},{"date":"2026-10-22","price":2600}],"storage":"warehouse","storage_hi":"गोदाम","storage_per_day":0.45,"shrink_per_day":0.0001,"verdict":"abstain","reason":"stale","age_days":59,"options":[]}

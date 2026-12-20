@@ -1,0 +1,1 @@
+{"commodity":"Tomato","market":"Nautnava APMC","history":[{"date":"2026-09-29","price":1859},{"date":"2026-10-30","price":1319},{"date":"2026-12-16","price":1000}],"storage":"crates (perishable)","storage_hi":"क्रेट","storage_per_day":6.0,"shrink_per_day":0.02,"verdict":"abstain","reason":"too_few_records","options":[]}

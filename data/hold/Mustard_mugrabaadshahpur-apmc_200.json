@@ -1,0 +1,1 @@
+{"commodity":"Mustard","market":"Mugrabaadshahpur APMC","history":[{"date":"2026-10-03","price":6000},{"date":"2026-10-31","price":6500},{"date":"2026-12-16","price":6500}],"storage":"warehouse","storage_hi":"गोदाम","storage_per_day":0.5,"shrink_per_day":0.0001,"verdict":"abstain","reason":"too_few_records","options":[]}

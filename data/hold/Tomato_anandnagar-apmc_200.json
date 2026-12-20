@@ -1,0 +1,1 @@
+{"commodity":"Tomato","market":"Anandnagar APMC","history":[{"date":"2026-09-30","price":2000},{"date":"2026-10-31","price":2348},{"date":"2026-12-18","price":1256}],"storage":"crates (perishable)","storage_hi":"क्रेट","storage_per_day":6.0,"shrink_per_day":0.02,"verdict":"abstain","reason":"too_few_records","options":[]}
